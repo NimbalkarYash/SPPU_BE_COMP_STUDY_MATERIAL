@@ -31,7 +31,6 @@ These resources helped me during my final-year coursework, so I compiled them in
 | **Information Retrieval** | [`InformationRetrieval/`](./InformationRetrieval) |
 | **Machine Learning** | [`MachineLearning/`](./MachineLearning) |
 | **Natural Language Processing** | [`nlp/`](./nlp) |
-| **Additional Research & Notes** | [`Research_paper_5_20.pdf`](./Research_paper_5_20.pdf) |
 
 ---
 
